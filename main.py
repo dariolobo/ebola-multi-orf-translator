@@ -10,7 +10,7 @@ peptides_found = find_multiple_orfs(genome_seq)
 
 # 3. Master report output
 print("=" * 60)
-print("AUTOMATED MULTI-ORF PIPELINE - GITHUB PORTAFOLIO STANDARDS")
+print("AUTOMATED MULTI-ORF PIPELINE")
 print("=" * 60)
 print(f"Organism:         {header[:50]}...")
 print(f"Total Peptides Extracted:   {len(peptides_found)}")
