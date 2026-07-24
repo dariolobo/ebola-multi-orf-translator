@@ -83,7 +83,7 @@ When running `python3 main.py`, the console displays a summary and a preview of 
 
 ```text
 ==================================================
-AUTOMATED MULTI-ORF PIPELINE - GITHUB PORTAFOLIO STANDARDS
+AUTOMATED MULTI-ORF PIPELINE
 ==================================================
 Organism:                >KJ660346.2 Zaire ebolavirus isolate H.sapiens-wt/...
 Total Peptides Extracted: 53
