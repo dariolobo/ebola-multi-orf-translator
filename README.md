@@ -6,13 +6,13 @@ An automated Python bioinformatics pipeline engineered to parse complete viral g
 
 ## 🧬 Scientific & Biological Context
 
-Unlike simple single-ORF prokaryotic scripts that only locate the first absolute initiation codon (`ATG`), this pipeline uses an iterative scanning strategy across all three forward reading frames. 
+Unlike simple single-ORF prokaryotic scripts that only locate the first absolute initiation codon (`ATG`), this pipeline uses an iterative scanning strategy to identify multiple open reading frames.
 
 The tool automates the functional annotation workflow by:
 1. Ingesting raw genomic sequence files in standard FASTA format (`ebola.fasta`).
 2. Scanning forward frames for initiation (`ATG`) and termination triplets (`UAA`, `UAG`, `UGA`).
 3. Translating nucleotide triplets into primary amino acid sequences using standard genetic code mapping.
-4. Exporting structured peptide records containing sequence lengths, reading frames, and translated protein products.
+4. Exporting structured peptide records containing sequence lengths and translated protein products.
 
 ---
 
@@ -44,7 +44,6 @@ Console Output / Multi-ORF Translation Report
 
 ### Prerequisites
 * **Python 3.8+**
-* **Biopython** library
 
 ### Installation
 
@@ -58,11 +57,6 @@ Console Output / Multi-ORF Translation Report
    ```bash
    python3 -m venv bio_env
    source bio_env/bin/activate
-   ```
-
-3. **Install dependencies:**
-   ```bash
-   pip install biopython
    ```
 
 ---
@@ -106,4 +100,3 @@ SUCCESS: Comprehensive results exported to 'ebola_results.txt'
 ## 🛠️ Built With
 
 * **[Python 3](https://www.python.org/)** - Core programming language.
-* **[Biopython](https://biopython.org/)** - For FASTA sequence parsing and biological data handling.
